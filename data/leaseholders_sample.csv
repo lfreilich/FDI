@@ -1,0 +1,7 @@
+name,flat_number,floor,building_block,address_line1,address_line2,address_line3,city,postcode,email,lease_reference
+Mr J Smith,D/4,1st,1,Flat D/4,49 Parkfield Rd,,Liverpool,L17 8UG,jsmith@example.com,GRT-LIV-001
+Mrs A Johnson,C/3,1st,1,Flat C/3,49 Parkfield Rd,,Liverpool,L17 8UG,ajohnson@example.com,GRT-LIV-002
+Mr P Williams,E/5,2nd floor,1,Flat E/5,49 Parkfield Rd,,Liverpool,L17 8UG,pwilliams@example.com,GRT-LIV-003
+Ms R Brown,A/1,ground,1,Flat A/1,49 Parkfield Rd,,Liverpool,L17 8UG,rbrown@example.com,GRT-LIV-004
+Mr T Davies,F/6,2nd,1,Flat F/6,49 Parkfield Rd,,Liverpool,L17 8UG,tdavies@example.com,GRT-LIV-005
+Mrs K Wilson,B/2,ground,1,Flat B/2,49 Parkfield Rd,,Liverpool,L17 8UG,kwilson@example.com,GRT-LIV-006

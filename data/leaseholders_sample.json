@@ -1,0 +1,80 @@
+[
+  {
+    "name": "Mr J Smith",
+    "flat_number": "D/4",
+    "floor": "1st",
+    "building_block": "1",
+    "address_line1": "Flat D/4",
+    "address_line2": "49 Parkfield Rd",
+    "address_line3": "",
+    "city": "Liverpool",
+    "postcode": "L17 8UG",
+    "email": "jsmith@example.com",
+    "lease_reference": "GRT-LIV-001"
+  },
+  {
+    "name": "Mrs A Johnson",
+    "flat_number": "C/3",
+    "floor": "1st",
+    "building_block": "1",
+    "address_line1": "Flat C/3",
+    "address_line2": "49 Parkfield Rd",
+    "address_line3": "",
+    "city": "Liverpool",
+    "postcode": "L17 8UG",
+    "email": "ajohnson@example.com",
+    "lease_reference": "GRT-LIV-002"
+  },
+  {
+    "name": "Mr P Williams",
+    "flat_number": "E/5",
+    "floor": "2nd floor",
+    "building_block": "1",
+    "address_line1": "Flat E/5",
+    "address_line2": "49 Parkfield Rd",
+    "address_line3": "",
+    "city": "Liverpool",
+    "postcode": "L17 8UG",
+    "email": "pwilliams@example.com",
+    "lease_reference": "GRT-LIV-003"
+  },
+  {
+    "name": "Ms R Brown",
+    "flat_number": "A/1",
+    "floor": "ground",
+    "building_block": "1",
+    "address_line1": "Flat A/1",
+    "address_line2": "49 Parkfield Rd",
+    "address_line3": "",
+    "city": "Liverpool",
+    "postcode": "L17 8UG",
+    "email": "rbrown@example.com",
+    "lease_reference": "GRT-LIV-004"
+  },
+  {
+    "name": "Mr T Davies",
+    "flat_number": "F/6",
+    "floor": "2nd",
+    "building_block": "1",
+    "address_line1": "Flat F/6",
+    "address_line2": "49 Parkfield Rd",
+    "address_line3": "",
+    "city": "Liverpool",
+    "postcode": "L17 8UG",
+    "email": "tdavies@example.com",
+    "lease_reference": "GRT-LIV-005"
+  },
+  {
+    "name": "Mrs K Wilson",
+    "flat_number": "B/2",
+    "floor": "ground",
+    "building_block": "1",
+    "address_line1": "Flat B/2",
+    "address_line2": "49 Parkfield Rd",
+    "address_line3": "",
+    "city": "Liverpool",
+    "postcode": "L17 8UG",
+    "email": "kwilson@example.com",
+    "lease_reference": "GRT-LIV-006"
+  }
+]
